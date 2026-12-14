@@ -30,3 +30,12 @@ Want to create reveal.js presentation in a graphical editor? Try <https://slides
 <div align="center">
   MIT licensed | Copyright © 2011-2026 Hakim El Hattab, https://hakim.se
 </div>
+
+---
+
+### Créditos e fonte original
+
+Este repositório é um fork de [hakimel/reveal.js](https://github.com/hakimel/reveal.js), criado e mantido pelos autores originais. Todo o crédito é deles.  
+Licença: MIT License (mantida sem alterações).
+
+**Fonte original:** https://github.com/hakimel/reveal.js
